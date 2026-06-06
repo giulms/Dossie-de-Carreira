@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evidências — Dossiê de Carreira</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <header class="topbar">
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    <span class="topbar-title">Evidências</span>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <main class="main">
+
+    <div class="page-header">
+      <h1>📎 Evidências</h1>
+      <p class="subtitle">Cada evidência possui contexto e relevância explicados.</p>
+    </div>
+
+    <div class="card">
+      <h2>Certificados</h2>
+      <table class="table">
+        <thead><tr><th>Certificado</th><th>Emissor</th><th>Data</th><th>Arquivo</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Academia QE</td>
+            <td>Accenture</td>
+            <td><!-- mês/ano --></td>
+            <td><a href="info/cert-academia-qe.pdf" target="_blank">Ver →</a></td>
+          </tr>
+          <tr>
+            <td>Testes Automatizados Karate DSL com Gatling</td>
+            <td>Udemy</td>
+            <td><!-- mês/ano --></td>
+            <td><a href="info/cert-karate.pdf" target="_blank">Ver →</a></td>
+          </tr>
+          <tr>
+            <td>Teste de Performance com K6</td>
+            <td>Udemy</td>
+            <td><!-- mês/ano --></td>
+            <td><a href="info/cert-k6.pdf" target="_blank">Ver →</a></td>
+          </tr>
+          <tr>
+            <td><!-- Outro certificado --></td>
+            <td><!-- Emissor --></td>
+            <td><!-- Data --></td>
+            <td><a href="info/" target="_blank">Ver →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Prints e Registros</h2>
+      <div class="evidence-grid">
+        <div class="evidence-item">
+          <img src="info/print-exemplo.png" alt="Registro" onerror="this.parentElement.style.display='none'" />
+          <p class="evidence-caption"><!-- Legenda: contexto e relevância --></p>
+        </div>
+      </div>
+      <p class="muted">Adicione imagens em <code>/info/</code> e referencie aqui.</p>
+    </div>
+
+    <div class="card">
+      <h2>Documentos</h2>
+      <table class="table">
+        <thead><tr><th>Documento</th><th>Descrição</th><th>Link</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Currículo</td>
+            <td>Versão atual</td>
+            <td><a href="info/curriculo.pdf" target="_blank">Ver →</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Notas e Avaliações</h2>
+      <p><!-- Capturas de feedback de professores, mentores ou colegas --></p>
+    </div>
+
+  </main>
+
+  <script src="js/sidebar.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

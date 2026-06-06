@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contexto — Dossiê de Carreira</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <header class="topbar">
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    <span class="topbar-title">Contexto</span>
+  </header>
+
+  <div class="overlay" id="overlay"></div>
+
+  <main class="main">
+
+    <div class="page-header">
+      <h1>🌐 Contexto</h1>
+    </div>
+
+    <div class="card">
+      <h2>Vagas Reais Pesquisadas</h2>
+      <table class="table">
+        <thead><tr><th>Cargo</th><th>Empresa</th><th>Senioridade</th><th>Principais Requisitos Citados</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>QA Engineer</td>
+            <td>CESAR</td>
+            <td><span class="badge badge-blue">Júnior</span></td>
+            <td>Cypress, Selenium ou Robot Framework; lógica de programação; escrita de casos de teste; Git</td>
+          </tr>
+          <tr>
+            <td>QA Engineer</td>
+            <td>CESAR</td>
+            <td><span class="badge badge-yellow">Pleno</span></td>
+            <td>Cypress, Appium ou Robot; CI/CD (GitLab/Jenkins); API testing (Postman/RestAssured); comunicação com stakeholders; inglês intermediário</td>
+          </tr>
+          <tr>
+            <td>SDET (Software Development Engineer in Test)</td>
+            <td>Mercado geral</td>
+            <td><span class="badge badge-yellow">Pleno</span></td>
+            <td>Java ou Python + framework de automação (Selenium/Cypress/Playwright); testes de API REST; pipelines CI/CD; metodologias ágeis; inglês técnico</td>
+          </tr>
+          <tr>
+            <td>QA Engineer Pleno</td>
+            <td>Capgemini</td>
+            <td><span class="badge badge-yellow">Pleno</span></td>
+            <td>Cypress ou Selenium; Java ou JavaScript; testes de performance (JMeter/Gatling); SQL; Azure DevOps ou Jenkins; inglês intermediário a avançado</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Requisitos Mais Comuns</h2>
+      <p style="margin-bottom:1rem;font-size:.85rem;color:#64748b">Consolidado das 4 vagas pesquisadas — frequência de aparição</p>
+      <div class="tag-cloud">
+        <span class="skill-tag">Cypress</span>
+        <span class="skill-tag">Selenium / Robot Framework</span>
+        <span class="skill-tag">Java ou JavaScript</span>
+        <span class="skill-tag">CI/CD (GitLab / Jenkins / Azure DevOps)</span>
+        <span class="skill-tag">Testes de API (Postman / RestAssured)</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">Testes de Performance (Gatling / JMeter)</span>
+        <span class="skill-tag">Metodologias Ágeis (Scrum / Kanban)</span>
+        <span class="skill-tag">Inglês intermediário</span>
+        <span class="skill-tag">SQL</span>
+        <span class="skill-tag">Escrita de planos e casos de teste</span>
+        <span class="skill-tag">Comunicação com stakeholders</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Comparação com Meu Perfil</h2>
+      <table class="table">
+        <thead><tr><th>Requisito do Mercado</th><th>Tenho?</th><th>Meu Nível Atual</th></tr></thead>
+        <tbody>
+          <tr><td>Cypress</td><td>✅</td><td>Intermediário — uso em produção no projeto Financeiro (Accenture)</td></tr>
+          <tr><td>Selenium / Appium</td><td>✅</td><td>Intermediário — usado no projeto Telecom (Accenture)</td></tr>
+          <tr><td>Robot Framework + Python</td><td>✅</td><td>Intermediário — projeto Telecom, automação mobile/web</td></tr>
+          <tr><td>Java</td><td>✅</td><td>Básico/Intermediário — testes com Gatling no projeto Financeiro</td></tr>
+          <tr><td>JavaScript</td><td>✅</td><td>Intermediário — Cypress + projetos faculdade</td></tr>
+          <tr><td>Testes de Performance (Gatling / K6)</td><td>✅</td><td>Intermediário — Gatling em produção; K6 certificado (Udemy)</td></tr>
+          <tr><td>CI/CD (Azure DevOps)</td><td>✅</td><td>Básico — uso no projeto Financeiro (Accenture)</td></tr>
+          <tr><td>Testes de API (Postman / Karate DSL)</td><td>✅</td><td>Intermediário — Karate DSL certificado; Postman no dia a dia</td></tr>
+          <tr><td>Escrita de planos e casos de teste</td><td>✅</td><td>Intermediário — entregues e aprovados em ambos projetos Accenture</td></tr>
+          <tr><td>Git</td><td>✅</td><td>Intermediário — uso diário, 29 repositórios públicos</td></tr>
+          <tr><td>SQL</td><td>⚠️</td><td>Básico — uso pontual; não é foco atual</td></tr>
+          <tr><td>Inglês intermediário / técnico</td><td>⚠️</td><td>Leitura e escrita OK; conversação é gap principal</td></tr>
+          <tr><td>Jenkins / GitLab CI</td><td>❌</td><td>Não utilizado ainda — familiaridade com Azure DevOps apenas</td></tr>
+          <tr><td>JMeter</td><td>❌</td><td>Não utilizado — equivalente coberto por Gatling e K6</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Análise</h2>
+      <p>
+        Perfil está bem alinhado com vagas de <strong>QA Pleno</strong> no mercado atual. Cypress, Robot Framework, Appium, Gatling, K6, Karate DSL e Azure DevOps já são usados em produção na Accenture — o que diferencia do candidato "apenas com cursos".
+      </p>
+      <p style="margin-top:.75rem">
+        Principais gaps: <strong>inglês conversacional</strong> (citado em todas as vagas Pleno/SDET), <strong>Jenkins/GitLab CI</strong> (alternativas ao Azure DevOps) e <strong>SQL</strong> (presente em vagas de empresas de produto). O inglês é o limitador mais crítico para vagas internacionais ou em empresas como Capgemini que atendem clientes estrangeiros.
+      </p>
+      <p style="margin-top:.75rem">
+        Para vagas de <strong>SDET</strong>, o diferencial exigido é maior domínio de Java/Python como linguagem de desenvolvimento — não apenas como linguagem de automação. Expansão nessa direção está no plano de médio prazo.
+      </p>
+    </div>
+
+  </main>
+
+  <script src="js/sidebar.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "nome": "Giulliano Muniz",
+  "curso": "Análise e Desenvolvimento de Sistemas",
+  "periodo": "5º período",
+  "email": "giulliano.mnz@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/giulliano-muniz-4510b0302",
+  "github": "https://github.com/giulms",
+  "foto": "./info/Foto Perfil.jpeg",
+  "curriculo": "./info/Currículo - Giulliano Muniz.pdf",
+  "objetivo_curto_prazo": "Automatizar processos com Power Automate, APIs e scripts; melhorar organização de entregas e comunicação técnica.",
+  "objetivo_medio_prazo": "Avançar em Quality Engineering e automação com autonomia técnica. Consolidar portfólio forte com projetos reais e impacto comprovado.",
+  "objetivo_longo_prazo": "Ser referência em automação e qualidade de software — liderar iniciativas, projetar arquiteturas escaláveis e contribuir com decisões estratégicas."
+}
